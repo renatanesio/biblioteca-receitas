@@ -1,0 +1,49 @@
+/* ==========================================================================
+   base.css — tokens de design (variáveis) e reset global
+   ========================================================================== */
+
+:root {
+    /*Paleta*/
+    --paper: #FFF7FA;
+    --paper2: #fbf0f4;
+    --ink: #32142F;
+    --muted: #E8A8C4;
+    --pink: #B01969;
+    --pink2: #c81373;
+    --gold: #F2B94B;
+    --green: #718A54;
+    --turquoise: #36A9A4;
+    --line: #f3cadb;
+
+    /* Tipografia */
+    --serif: 'Cormorant Garamond', 'EB Garamond', Georgia, 'Times New Roman', serif;
+    --body: 'EB Garamond', 'Cormorant Garamond', Georgia, serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    background: #f1e3e8;
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 17px;
+    -webkit-text-size-adjust: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Controles de formulário herdam a fonte e a cor do documento */
+button,
+input,
+select,
+textarea {
+    font: inherit;
+    color: inherit;
+}
