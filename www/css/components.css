@@ -1,0 +1,14 @@
+/* ==========================================================================
+   components.css — peças reutilizáveis em várias telas:
+   barra superior, botões, fita (ribbon), ornamento, filete, toast e diálogo
+   ========================================================================== */
+
+/* ---------- Barra superior (fixa no topo) ---------- */
+.bar {
+    position: sticky; top: 0; z-index: 20;
+    background: var(--pink); color: #f7ecf0;
+    display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
+    padding: 8px 10px;
+    padding-top: max(8px, env(safe-area-inset-top));
+    box-shadow: 0 2px 8px #efe6e9;
+}
